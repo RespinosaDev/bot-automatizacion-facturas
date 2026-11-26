@@ -18,4 +18,4 @@ El bot coge los PDF de una carpeta de entrada y saca el texto. Si la factura est
 
 ## Resultados
 
-Con las 9 facturas de ejemplo (ficticias), 5 salen válidas y 4 van a revisión por errores de importes, NIF o duplicados. Una factura con texto se procesa en menos de 0,01 s y una escaneada en unos 0,8 s.
+Con las 9 facturas de ejemplo (ficticias), 5 salen válidas y 4 van a revisión por errores de importes, NIF o duplicados. Una factura con texto se procesa en menos de 0,01 s y una escaneada en unos 0,8s.
